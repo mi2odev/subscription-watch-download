@@ -10,6 +10,13 @@
 
 <sub>Free · No ads · No account · Works offline</sub>
 
+<br /><br />
+
+<img src="screenshots/1-home.png" width="31%" alt="Dashboard" />&nbsp;
+<img src="screenshots/2-subscriptions.png" width="31%" alt="Subscriptions" />&nbsp;
+<img src="screenshots/3-analytics.png" width="31%" alt="Analytics" />
+
+
 </div>
 
 ---
